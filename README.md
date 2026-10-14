@@ -7,7 +7,7 @@ On the site: https://vovazakharov.com/music/sorry
 ## Files
 
 - `sorry_mix.mp3` — the mix, unmastered: what the master was made from.
-- `sorry.mp3` — the master, as the site plays it.
+- `за_обложкой - Прости.mp3` — the master, as the site plays it.
 - `mastering/` — the script that made the master: `master.py`, the `spectrum.py` it imports, and their `requirements.txt`.
 
 ## How it was mastered
